@@ -1,4 +1,4 @@
-# PuckCooks: M's Simply Sourdough
+# M's Simply Sourdough
 
 This repository contains the source code for the "M's Simply Sourdough" website.
 
